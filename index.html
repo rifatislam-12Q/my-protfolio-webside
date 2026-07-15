@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rifat's Portfolio</title>
+    <link rel="stylesheet" href="styel.css">
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- navbar start -->
+<header>
+    <nav class="container">
+        <h1 class="logo">R<span class="logo-I">I</span>F<span class="logo-I">A</span>T</h1>
+        <ul>
+            <li><a href="">Portfolio</a></li>
+            <li><a href="">Blog</a></li>
+            <li><button class="common-btn">Contact me</button></li>
+        </ul>
+    </nav>
+</header>
+<!-- navbar end -->
+
+<!-- hero section start -->
+<section class="hero-parent container">
+    <!-- left div -->
+    <div class="hero-left">
+        <p class="subtitle">Hi I am</p>
+        <h1>Rifat</h1>
+        <p class="description">I am Rifat, a passionate web development student, hardworking, creative, eager to learn, and determined to become a professional developer.</p>
+        <!-- Vul thik kora hoyeche: class="" attribute lekha hoyeche -->
+        <div class="hero-left-btn-parent">
+            <button class="common-btn"> download cv </button>
+            <button class="outline-btn"> contact </button>
+        </div>
+    </div>
+
+    <!-- right div -->
+    <div class="hero-right">
+        <img src="hardy.png" alt="Rifat">
+    </div>
+</section>
+<!-- hero section end -->
+
+<!-- abute sction start -->
+<section class="container about-parent">
+    <h2>About me</h2>
+    <p>I am Rifat, a passionate web development student who enjoys creating modern websites. I am hardworking, creative, eager to learn new technologies, and committed to becoming a skilled full-stack developer.</p>
+    <div class="about-box-parent">
+        <!-- Vul thik kora hoyeche: CSS class target korar jonno '.box' replace kore custom style deya hoyeche -->
+        <div class="about-box">
+            <p>name:</p>
+            <h2>Rifat</h2>
+        </div>
+        <div class="about-box">
+            <p>email:</p>
+            <h2>rifat@email</h2>
+        </div>
+        <div class="about-box">
+            <p>date of birth:</p>
+            <h2>11-1-2005</h2>
+        </div>
+        <div class="about-box">
+            <p>number:</p>
+            <h2>01310168356</h2>
+        </div>
+    </div>
+</section>
+<!-- abute sction end -->
+
+<!-- what i do section -->
+<section class="container what-i-do-parent">
+    <h2>what I do</h2>
+    <p class="section-desc">
+        A professional web developer creates modern, responsive, and user-friendly websites using HTML, CSS, JavaScript, and other web technologies. They focus on clean code, performance, accessibility, and responsive design while continuously learning new tools and frameworks to build high-quality digital experiences that meet user and business needs.
+    </p>
+
+    <div class="what-i-do-card-container">
+        <div class="what-i-do-card">
+            <img src="js.png" alt="Vanilla JS">
+            <h2>vanilla j.s</h2>
+            <p>Builds fast, scalable, and efficient server-side JavaScript applications</p>
+        </div>
+        <div class="what-i-do-card">
+            <img src="react.png" alt="Frameworks">
+            <h2>angular, react, vue</h2>
+            <p>Builds interactive, dynamic, and modern user interfaces for global platforms.</p>
+        </div>
+        <div class="what-i-do-card">
+            <!-- Vul thik kora hoyeche: </h2> tag clear lekha hoyeche -->
+            <img src="nodejs.png" alt="Node JS">
+            <h2>node.js</h2>
+            <p>Builds fast, scalable, and efficient server-side JavaScript applications</p>
+        </div>
+        <div class="what-i-do-card">
+            <img src="mongo.png" alt="Python & Design">
+            <h2>python and design</h2>
+            <p>Develops powerful backend logic and designs beautiful, data-driven systems.</p>
+        </div>
+    </div>
+</section>
+<!-- what i do section -->
+
+<!-- my emagin words -->
+<!-- Vul thik kora hoyeche: cantiner -> container ar class/spelling fix -->
+<section class="my-amazing-parent container">
+    <h2>my amazing section</h2>
+    <div class="galiery">
+        <div class="gallery-item"><img src="img1.jpg" class="profile-img" alt="Work 1"></div>
+        <div class="gallery-item"><img src="img2.jpg" class="profile-img" alt="Work 2"></div>
+        <div class="gallery-item"><img src="img3.jpg" class="profile-img" alt="Work 3"></div>
+        <div class="gallery-item"><img src="img4.jpg" class="profile-img" alt="Work 4"></div>
+        <div class="gallery-item"><img src="img5.jpg" class="profile-img" alt="Work 5"></div>
+        <div class="gallery-item"><img src="img6.jpg" class="profile-img" alt="Work 6"></div>
+    </div>
+</section>
+<!-- emagin end -->
+
+<!-- footer -->
+<footer class="footer-parent">
+    <div class="container footer-container">
+        <div class="footer-info">
+            <h2>let's connect</h2>
+            <p>Thank you for visiting my portfolio. Feel free to contact me for collaboration, freelance projects, or exciting web development opportunities.</p>
+            <div class="social-icons">
+                <img src="insta.png" alt="Instagram">
+                <img src="facebook.png" alt="Facebook">
+                <img src="twitter.png" alt="Twitter">
+            </div>
+        </div>
+
+        <div class="footer-form">
+            <h2>let's message me</h2>
+            <form>
+                <input type="text" placeholder="your name" required>
+                <input type="email" placeholder="your email" required>
+                <!-- Vul thik kora hoyeche: textarea input selector change kora hoyeche -->
+                <textarea placeholder="message" rows="4" required></textarea>
+                <button type="submit" class="common-btn">submit</button>
+            </form>
+        </div>
+    </div>
+</footer> 
+
+</body>
+</html>

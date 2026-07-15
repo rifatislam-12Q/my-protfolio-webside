@@ -1,0 +1,304 @@
+/* riset styel */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; /* Element layout consistent rakhar jonno */
+    font-family: "Roboto", sans-serif;
+}
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+/* common style */
+.common-btn{
+    background-color: #fd6e0a;
+    padding: 12px 25px;
+    font-weight: bold;
+    font-size: 18px;
+    color: white;
+    border-radius: 8px; /* border: radius drop kore thik kora hoyeche */
+    border: 1px solid #fd6e0a;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.common-btn:hover{
+    background-color: #e05d04;
+}
+.outline-btn{
+    background-color: transparent;
+    padding: 12px 25px;
+    font-weight: bold;
+    font-size: 18px;
+    color: #fd6e0a;
+    border: 2px solid #fd6e0a; /* border property fixed */
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+.outline-btn:hover{
+    background-color: #fd6e0a;
+    color: white;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px; /* Padding standard kora hoyeche jate grid e problem na hoy */
+}
+
+/* Navbar CSS start */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+.logo{
+    font-weight: bold;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+.logo-I{
+    color: #fd6e0a;
+}
+ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+}
+ul li a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 18px;
+    transition: 0.3s;
+}
+ul li a:hover {
+    color: #fd6e0a;
+}
+
+/* hero section styel */
+.hero-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff8f5; /* BG design smooth kora hoyeche */
+    padding-top: 60px;
+    padding-bottom: 60px;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+.hero-left {
+    flex: 1;
+    padding-right: 50px;
+}
+.hero-left .subtitle {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+}
+.hero-left h1{
+    font-weight: 800;
+    font-size: 60px;
+    margin-bottom: 12px;
+    color: #181818;
+}
+.hero-left .description {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+.hero-left-btn-parent{
+    margin-top: 12px;
+}
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+.hero-right img {
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/*  about section */
+.about-parent{
+    background-color: #fff8f5;
+    margin: 80px auto;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+}
+.about-parent h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.about-parent p{
+    margin: 0 auto 30px auto;
+    max-width: 800px;
+    color: #666;
+    line-height: 1.6;
+}
+.about-box-parent{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.about-box{
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+.about-box p {
+    margin: 0 0 5px 0 !important;
+    color: #fd6e0a;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+.about-box h2 {
+    font-size: 20px;
+    color: #333;
+}
+
+/* what i do scetion */
+.what-i-do-parent{
+    margin: 80px auto;
+    text-align: center;
+}
+.what-i-do-parent h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.what-i-do-parent .section-desc {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    color: #666;
+    line-height: 1.6;
+}
+.what-i-do-card-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.what-i-do-card {
+    border: 1px solid #ebdcd0;
+    padding: 30px 20px;
+    border-radius: 15px;
+    flex: 1;
+    background: #fff;
+    transition: 0.3s;
+}
+.what-i-do-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(253, 110, 10, 0.1);
+}
+.what-i-do-card img {
+    margin: 0 auto 15px auto;
+    height: 60px;
+}
+.what-i-do-card h2{
+    margin: 15px 0 10px 0;
+    font-size: 22px;
+    text-transform: capitalize;
+}
+.what-i-do-card p{
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/*  amazin parent work section */
+.my-amazing-parent{
+    text-align: center;
+    margin: 80px auto;
+}
+.my-amazing-parent h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+.galiery{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+}
+.gallery-item {
+    border-radius: 12px;
+    overflow: hidden;
+    height: 250px;
+}
+.profile-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Aspect ratio drop na korar jonno */
+    transition: 0.5s;
+}
+.gallery-item:hover .profile-img {
+    transform: scale(1.1);
+}
+
+/* footer section  */
+footer {
+    background-color: #fff8f5;
+    padding: 60px 0;
+    margin-top: 80px;
+}
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.footer-info {
+    flex: 1;
+}
+.footer-info h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.footer-info p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+.social-icons img {
+    width: 35px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+.footer-form {
+    flex: 1;
+}
+.footer-form h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+footer form input, footer form textarea{
+    outline: none;
+    border: 1px solid #ebdcd0;
+    background-color: white;
+    padding: 12px 15px;
+    border-radius: 8px;
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+footer form textarea {
+    resize: none;
+}
